@@ -45,7 +45,6 @@
   window.addEventListener('resize', requestEffects)
 
   // An entrance plays once per downward pass. Ambient details run only in view.
-  const compact = matchMedia('(max-width:760px), (max-height:500px) and (orientation:landscape)')
   const observer = new IntersectionObserver(entries => {
     for (const {target, isIntersecting, boundingClientRect} of entries) {
       target.classList.toggle('onstage', isIntersecting)
@@ -60,7 +59,7 @@
       }
     }
     requestEffects()
-  }, {rootMargin: compact.matches ? '0px 0px -74px 0px' : '0px'})
+  }, {rootMargin: '0px 0px -76px 0px'})
   cues.forEach(el => observer.observe(el))
   function updateMotion() {
     const stop = paused || !inView || motion.matches || document.hidden

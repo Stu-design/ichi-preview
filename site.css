@@ -13,7 +13,9 @@ body{background:#12100e}
 #media{position:relative;isolation:isolate;overflow:hidden;text-align:center;padding:clamp(32px,4.5vw,72px) 0;margin-top:clamp(44px,6vw,88px);background:#201b14;border-block:1px solid var(--line)}
 #media h3{margin:0;line-height:1.4}
 #media-title strong{display:block;white-space:nowrap;font-size:clamp(22px,5.5vw,72px);font-weight:800;letter-spacing:-.035em;color:var(--gold)}
-#media-title span{display:block;font-size:clamp(17px,2vw,28px);margin-top:.4em}
+#media-title small{font-size:.52em;color:#fcf6ec}
+#media-title span{display:block;font-size:clamp(14px,2vw,28px);margin-top:.55em}
+#media-title b{color:var(--gold)}
 .contact-links{grid-column:1/-1;display:flex;align-items:center;flex-wrap:wrap;gap:8px clamp(30px,5vw,72px)}
 .contact-links a{display:inline-flex;align-items:center;gap:10px;color:var(--gold);min-height:48px;font-weight:600}
 .contact-links a:hover{text-decoration:underline;text-underline-offset:5px}

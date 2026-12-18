@@ -151,36 +151,49 @@ nav a{display:grid;place-items:center;min-width:44px;font-size:14px}
 #hero:not([data-ready]) *{animation:none!important}
 
 #hero .room{object-position:50% 28%}
-@media(min-width:761px) and (max-width:1090px){
-  #hero.d .slides{left:40%}
-  #hero.d .hours b{font-size:18px;gap:6px}
-  #hero.d .actions a{padding:0 8px;min-width:124px}
-  #hero.d .actions a:first-child{min-width:177px}
+/* The same two actions stay within reach throughout the page. */
+#hero.d .actions{
+  position:fixed;bottom:0;left:0;right:0;z-index:6;
+  padding:10px var(--edge) max(12px,env(safe-area-inset-bottom));background:#100d0bfd;
+  display:flex;justify-content:center;gap:10px
 }
-@media(min-width:1091px) and (max-width:1220px){#hero.d .slides{left:44%}}
+#hero.d .ticker,#hero.d .pause{bottom:var(--bar)}
+#hero.d .slides{left:auto;right:var(--edge);transform:none}
+body .page{padding-bottom:calc(86px + env(safe-area-inset-bottom))}
+@media(min-width:761px) and (min-height:501px){
+  #hero.d{
+    --bar:calc(64px + max(12px,env(safe-area-inset-bottom)));
+    --bottom:calc(var(--bar) + var(--ticker) + clamp(12px,3svh,36px));
+  }
+  #hero.d .actions{border-top:1px solid #ffe9be24}
+  #hero.d .actions a{min-width:222px;font-size:16px;padding-inline:22px}
+  #hero.d .center{top:calc(45% - 36px)}
+  #hero.d .scene{bottom:var(--bar)}
+}
+@media(min-width:761px) and (min-height:501px) and (max-height:680px){
+  #hero.d{--radius:20svh}
+  #hero.d .center{top:calc(42% - 35px)}
+  #hero.d h1{font-size:min(5.7vw,7.5svh)}
+  #hero.d .hours b{font-size:20px}
+  #hero.d header{height:70px}
+}
 @media(max-width:760px), (max-height:500px) and (orientation:landscape){
   #hero.d{
     --bar:calc(10px + clamp(48px,6.6svh,60px) + max(12px,env(safe-area-inset-bottom)));
     --bottom:calc(var(--bar) + var(--ticker) + 18px);
     --edge:max(4vw,env(safe-area-inset-left),env(safe-area-inset-right));
   }
-  #hero.d .actions{
-    position:fixed;bottom:0;left:0;right:0;z-index:6;
-    padding:10px var(--edge) max(12px,env(safe-area-inset-bottom));background:#100d0bfd;
-    display:flex;justify-content:center;gap:8px
-  }
+  #hero.d .actions{gap:8px}
   #hero.d .actions a{flex:1;min-width:0;min-height:clamp(48px,6.6svh,60px);max-width:240px;gap:6px}
   #hero.d .actions a:first-child{flex:1.17;max-width:286px;min-width:0}
-  #hero.d .ticker,#hero.d .pause{bottom:var(--bar)}
   #hero.d .hours,#hero.d .slides{bottom:var(--bottom)}
-  #hero.d .slides{left:auto;right:var(--edge);transform:none;height:48px;gap:5px}
+  #hero.d .slides{height:48px;gap:5px}
   #hero.d .hours b{gap:6px;font-size:clamp(17px,5vw,24px)}
   #hero.d .hours i{width:15px}
   #hero.d .center{top:calc((100% - var(--bottom) + 20px)/2)}
   #hero.d .record{width:clamp(46px,6.6svh,59px)}
   #hero.d .locale small{font-size:12px}
   #hero.d .hours span{font-size:12px}
-  body .page{padding-bottom:calc(86px + env(safe-area-inset-bottom))}
 }
 @media(max-width:390px){
   #hero.d .slides i{width:8px}
@@ -297,9 +310,6 @@ nav a{display:grid;place-items:center;min-width:44px;font-size:14px}
 
 #hero .phone-link{font-variant-numeric:tabular-nums;white-space:nowrap;letter-spacing:0}
 #hero .phone-link svg{flex:none;width:18px;height:18px}
-@media (min-width:761px) and (max-width:1090px) and (min-height:501px){
-  #hero.d .actions .phone-link svg{display:none}
-}
 @media (max-width:345px) and (prefers-reduced-motion:no-preference){
   #hero.d.reading .actions a{font-size:12px}
 }
