@@ -19,8 +19,8 @@ dialog{background:#191815;color:#f7efe1;border:1px solid #f3dbaf55;border-radius
 .a{background:#090705;color:#fff4de}.a .locale{font:500 12px var(--sans);letter-spacing:.2em;gap:18px}.locale .icon{width:20px;height:26px;color:var(--gold)}.locale em{width:36px;background:var(--gold)}
 .scene,.haze,.dust{position:absolute;inset:0;pointer-events:none}.a .scene{animation:unfold 1.2s .28s cubic-bezier(.75,0,.17,1) both}
 .a .room{filter:sepia(.36) saturate(.89) brightness(.77);animation:zoom 15s ease-out both}
-.a .haze{background:linear-gradient(#090502db,transparent 32%,transparent 58%,#070300e8),radial-gradient(ellipse at center,#0c0804ae 6%,#0e080468 45%,#05040277 95%),linear-gradient(120deg,#70340034,transparent 60%)}.a .center{position:absolute;left:50%;top:49%;transform:translate(-50%,-50%);text-align:center;width:max-content;mix-blend-mode:screen}
-.monogram{width:min(26vw,40vh);height:min(20.45vw,31.5vh);margin:0 auto;position:relative;animation:light 1.7s var(--ease) both}.monogram .logo{filter:contrast(1.15) saturate(.83);mask-image:radial-gradient(ellipse,#000 62%,transparent 82%)}
+.a .haze{background:linear-gradient(#090502db,transparent 32%,transparent 58%,#070300e8),radial-gradient(ellipse at center,#0c0804ae 6%,#0e080468 45%,#05040277 95%),linear-gradient(120deg,#70340034,transparent 60%)}.a .center{position:absolute;left:50%;top:49%;transform:translate(-50%,-50%);text-align:center;width:max-content}
+.monogram{width:min(26vw,40vh);height:min(20.45vw,31.5vh);margin:0 auto;position:relative;animation:light 1.7s var(--ease) both}
 .a .category{margin:0 0 2.7vh;font-size:clamp(10px,1vw,14px);font-weight:500;color:#ffe6b4;letter-spacing:.38em;animation:rise .95s .68s both}
 .a h1{font:500 clamp(22px,2.4vw,44px)/1.6 var(--sans);letter-spacing:.24em;text-shadow:0 2px 16px #0008;padding-left:.65em;animation:rise .95s .82s both}
 .dial{position:absolute;height:min(58vh,46vw);aspect-ratio:1;top:-10%;left:50%;transform:translate(-50%,0);border-radius:50%;mask-image:linear-gradient(#000 0%,#0009 35%,transparent 69%);border:1px solid #f7d39a55;animation:dial 2s var(--ease) both}
@@ -72,7 +72,7 @@ dialog{background:#191815;color:#f7efe1;border:1px solid #f3dbaf55;border-radius
 .d .record{position:relative;inset:auto;width:clamp(56px,8.2svh,80px);background:linear-gradient(120deg,#fff3c1,#fed453 72%);box-shadow:0 0 20px #f8b83b1f}
 .d .room{filter:sepia(.29) saturate(1.08) brightness(.82)}
 .d .haze{background:linear-gradient(#060301ed,transparent 30%,#09060130 58%,#050301f5 94%),radial-gradient(ellipse at 50% 42%,#120702dc 0%,#120a03a6 26%,#11070555 55%,#0a030083)}
-.d .center{top:45%;mix-blend-mode:screen}
+.d .center{top:45%}
 .d .monogram{animation:none;width:calc(var(--radius)*1.57);height:calc(var(--radius)*1.235)}
 .d .monogram .logo{animation:light 1.55s var(--ease) both}
 .d .dial{top:calc(var(--radius)*-.2);height:calc(var(--radius)*2);border-color:#ffe29163}
