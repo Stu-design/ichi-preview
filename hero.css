@@ -313,3 +313,27 @@ body .page{padding-bottom:calc(86px + env(safe-area-inset-bottom))}
 @media (max-width:345px) and (prefers-reduced-motion:no-preference){
   #hero.d.reading .actions a{font-size:12px}
 }
+
+/* The program credit links to the first section, clear of the shop mark. */
+.feature-link{
+  display:flex;align-items:center;gap:.55em;position:absolute;z-index:4;bottom:var(--bottom);
+  left:50%;transform:translateX(-50%);min-height:52px;white-space:nowrap;
+  font-size:clamp(14px,1.18vw,18px);font-weight:650;letter-spacing:.03em;
+  color:#fff9ed;text-shadow:0 1px 4px #000
+}
+.feature-link .icon{width:1.32em;height:1.32em;color:var(--gold)}
+.feature-link .down{width:1em;height:1em}
+.feature-link span{border-bottom:1px solid #ffdf8099;padding:5px 0}
+.feature-link:hover span{color:var(--gold);border-color:currentColor}
+@media(max-width:760px){
+  .feature-link{top:clamp(33px,5.5svh,45px);bottom:auto;transform:translate(-50%,-50%);min-height:44px;font-size:clamp(12px,3.55vw,16px);gap:.35em}
+  #hero.d .locale>div:last-child{display:none}
+  #hero.d .category{letter-spacing:.15em}
+  #hero.d .category:before{content:"上野二丁目　"}
+}
+@media(max-height:500px) and (orientation:landscape){
+  .feature-link{top:26px;bottom:auto;transform:translate(-50%,-50%);min-height:44px;font-size:13px;gap:.35em}
+}
+@media(max-width:370px){
+  .feature-link .icon:first-child{display:none}
+}
